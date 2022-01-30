@@ -1,7 +1,7 @@
 # Technical Overview
 
 ## Table of contents
-### 1. [Introduction](https://github.com/mjlomeli/NitradoAPI/wiki#introduction)
+### 1. [Create API Key](https://github.com/mjlomeli/NitradoAPI/wiki#creating-an-api-key)
    > Shows how to get access to your API key.
 ### 2. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
    > Shows how to log in to the client and use the basic code interface
