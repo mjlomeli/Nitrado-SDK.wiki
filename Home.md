@@ -19,7 +19,7 @@ and create an API key.
 ### Login
 Login and go into your account.
 
-<img src="./images/dropdown.png" alt="login" /><br />
+<img src="./images/dropdown.png" alt="login" width="100px"/><br />
 
 ### Account
 From your account, head over to the options. Click on the
