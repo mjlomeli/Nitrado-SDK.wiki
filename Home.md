@@ -1,12 +1,13 @@
 # Technical Overview
 
 ## Table of contents
-### 1. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
+### 1. [Introduction](https://github.com/mjlomeli/NitradoAPI/wiki#introduction)
+### 2. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
    > Shows how to log in and use the basic code interface
-### 2. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
-   > 
-### 3. [GameServer](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
-   > 
+### 3. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
+   > Data provided outside of the game server. Like server status, user id, and auto extension plan.
+### 4. [GameServer](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
+   > Data directly related to the game server. This includes the player list, game settings, etc.
 
 
 # Introduction
