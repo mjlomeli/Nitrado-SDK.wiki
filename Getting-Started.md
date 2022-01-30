@@ -133,3 +133,60 @@ print(official)
    ...
 ]
 ```
+
+### 1.6 Ark Banned List
+Gets a list of all the Xbox Player id's banned from Ark.
+```python
+banned = NitradoAPI.banned_list()
+print(banned)
+```
+
+```json
+[
+  '2814645366418000', 
+  '2533274932298458', 
+  '2533275016810541',
+  '2533274897716187', 
+  ...
+]
+```
+
+### 1.7 Health Check
+Checks the health of your connection with the API.
+```python
+api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+print(api.health_check())
+```
+> 'All systems operate as expected.'
+
+
+### 1.8 Maintenance Status
+Gives you the status of your cloud, dns, domain, and pmacct.
+```python
+api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+print(api.maintenance_status())
+```
+
+
+```json
+{
+  "maintenance": {
+    "cloud_backend": false,
+    "dns_backend": false,
+    "domain_backend": false,
+    "pmacct_backend": false
+  }
+}
+```
+
+
+
+
+### 1.9 API Version
+Gets the API Version
+```python
+api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+print(api.version())
+```
+
+> 'nitrapi-794'
