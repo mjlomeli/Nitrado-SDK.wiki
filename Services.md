@@ -43,7 +43,7 @@ print(service.id) # => '10431117'
 ```
 
 
-### 2.2 Getting all Services
+### 2.3 Getting all Services
 There are two ways to get all services. From the default API which already fetches all or manually.
 ```python
 from nitrado_api import NitradoAPI
@@ -54,15 +54,23 @@ from services import Services
 all_services = Services.all() # manually fetching services
 ```
 
-### 2.3 Getting service by service id
+### 2.4 Getting service by service id
 You can also fetch a service by providing the service id.
 ```python
 from services import Services
 service = Services.find_service(111111) # manually fetching a service
 ```
 
+### 2.5 Convert service to GameServer
+A service can be converted to a GameServer.
+```python
+from services import Services
+service = Services.find_service(111111)
+game_server = service.game_server()
+```
 
-### 2.4 Logs
+
+### 2.6 Logs
 Gets the logs of the service. This includes server changes (e.g. restarts/reboots).
 ```python
 from services import Services
@@ -91,7 +99,7 @@ print(service.logs())
 ]
 ```
 
-### 2.5 Notifications
+### 2.7 Notifications
 Gets a list of all the notifications
 ```python
 from services import Services
@@ -99,7 +107,7 @@ service = Services.find_service(111111)
 print(service.notifications())
 ```
 
-### 2.6 List Tasks
+### 2.8 List Tasks
 Gets a list of all the automated tasks (e.g. daily server restarts).
 ```python
 from services import Services
@@ -107,7 +115,7 @@ service = Services.find_service(111111)
 print(service.tasks())
 ```
 
-### 2.7 Create Tasks
+### 2.9 Create Tasks
 Creates an automated tasks (e.g. daily server restarts). The following are the actions methods
 available:
  - game_server_restart
@@ -128,7 +136,7 @@ task = {
 service.create_task(**task) # => True if successful else False
 ```
 
-### 2.8 Update Task
+### 2.10 Update Task
 Updates an automated tasks having the task id (e.g. daily server restarts). The following are the actions methods
 available:
 - game_server_restart
@@ -150,7 +158,7 @@ task = {
 service.update_task(**task) # => True if successful else False
 ```
 
-### 2.8 Delete Task
+### 2.11 Delete Task
 Deletes an automated tasks having the task id.
 ```python
 from services import Services
