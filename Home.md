@@ -40,6 +40,7 @@ want your token to be granted.
 
 
 ## API Key
-This is your API Key. Don't share it with anyone.
+This is your API Key. Don't share it with anyone. They key can potentially be used to
+change your account password or stop your server, depending on the access you chose to grant.
 
 <img src="./images/key.png" alt="key" /><br />
