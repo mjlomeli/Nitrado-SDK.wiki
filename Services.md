@@ -10,7 +10,6 @@ NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
 
 ### Using Services
 Once connected to the client, you should have access to any of the API calls in these examples.
-These two examples show how to get the service and game server data.
 
 ### 2.2 Service Attributes
 Each service has the following public attributes with example data.
