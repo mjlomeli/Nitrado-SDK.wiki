@@ -51,7 +51,7 @@ api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 all_services = api.services # From the default api
 
 from services import Services
-all_services = Services.all() # manually fetching services
+all_services = Services.all() # manually fetching all services
 ```
 
 ### 2.4 Getting service by service id
