@@ -114,6 +114,24 @@ from services import Services
 service = Services.find_service(111111)
 print(service.tasks())
 ```
+```json
+[
+  {
+    "action_data": "Server restarting",
+    "action_method": "game_server_restart",
+    "day": "*",
+    "hour": "5",
+    "id": 11111,
+    "last_run": 0,
+    "minute": "6",
+    "month": "*",
+    "next_run": "2022-01-31T05:06:00",
+    "status": "active",
+    "timezone": "Europe/Berlin",
+    "weekday": "*"
+  }
+]
+```
 
 ### 2.9 Create Tasks
 Creates an automated tasks (e.g. daily server restarts). The following are the actions methods
