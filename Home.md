@@ -2,8 +2,9 @@
 
 ## Table of contents
 ### 1. [Introduction](https://github.com/mjlomeli/NitradoAPI/wiki#introduction)
+   > Shows how to get access to your API key.
 ### 2. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
-   > Shows how to log in and use the basic code interface
+   > Shows how to log in to the client and use the basic code interface
 ### 3. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
    > Data provided outside of the game server. Like server status, user id, and auto extension plan.
 ### 4. [GameServer](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
