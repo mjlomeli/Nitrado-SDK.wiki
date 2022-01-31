@@ -91,7 +91,27 @@ game_server = game_server.cluster_id()
 
 > '=fjlsajfdkajsflkjsakljfklasdjlfj12312312313213'
 
-### 3.6 Logs Shooter Game
+### 3.6 Download Logs
+
+Downloads the logs into the provided directory path.
+
+```python
+from game_server import GameServer
+game_server = GameServer.find_game_server(111111)
+game_server.logs_download('path/to/your/folder')
+```
+
+```text
+[2022.01.30-15.44.16:154][884]2022.01.30_15.44.16: API joined this ARK!
+[2022.01.30-15.48.00:661][515]2022.01.30_15.48.00: API - Lvl 74 () was killed!
+[2022.01.30-15.48.55:898][127]2022.01.30_15.48.55: API (API): hello
+[2022.01.30-15.48.59:154][225]2022.01.30_15.48.59: API (API): how is everyone
+[2022.01.30-15.49.03:639][360]2022.01.30_15.49.03: API (API): what am i doing here....
+[2022.01.30-15.49.14:631][657]2022.01.30_15.49.14: API (API): i'm all by myself going crazy talking to no one!
+[2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): alright, bye
+```
+
+### 3.7 Logs Shooter Game
 
 Gets the logs of the shooter game. This includes all extra data if gameplay logging is on.
 
@@ -111,7 +131,7 @@ print(game_server.logs_shooter_game())
 [2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): alright, bye
 ```
 
-### 3.7 Logs Shooter Game Last
+### 3.8 Logs Shooter Game Last
 
 Gets the previously saved logs of the shooter game. This includes all extra data if gameplay logging is on.
 
@@ -131,7 +151,7 @@ print(game_server.logs_shooter_game_last())
 [2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): alright, bye
 ```
 
-### 3.8 Logs Restart
+### 3.9 Logs Restart
 
 Gets the logs from a restart.
 
@@ -148,7 +168,7 @@ Wed, 26 Jan 2022 00:49:46 -0500 Server restart requested (WINDOWS)
 2022-01-26 05:50:46 Server stop requested (Webinterface)
 ```
 
-### 3.9 Stop Server
+### 3.10 Stop Server
 
 Stops the server.
 
@@ -158,7 +178,7 @@ game_server = GameServer.find_game_server(111111)
 game_server.stop()
 ```
 
-### 3.10 Start Server
+### 3.11 Start Server
 
 Starts the server.
 
@@ -168,7 +188,7 @@ game_server = GameServer.find_game_server(111111)
 game_server.start()
 ```
 
-### 3.11 Restart Server
+### 3.12 Restart Server
 
 Restarts the server.
 
@@ -178,7 +198,7 @@ game_server = GameServer.find_game_server(111111)
 game_server.restart()
 ```
 
-### 3.12 Donation Settings
+### 3.13 Donation Settings
 
 Gets the settings for donations.
 
@@ -199,7 +219,7 @@ print(game_server.donation_settings())
 }
 ```
 
-### 3.13 Update Donation Settings
+### 3.14 Update Donation Settings
 
 Updates the settings for donations.
 
@@ -225,7 +245,7 @@ game_server.update_donation_settings(**settings)
 }
 ```
 
-### 3.14 List All Players
+### 3.15 List All Players
 
 Gets a list of all users who have been in the server.
 
@@ -261,7 +281,7 @@ print(game_server.players())
 ]
 ```
 
-### 3.15 Setting Sets
+### 3.16 Setting Sets
 
 Gets the game's settings in different sets. The example is a very small snippet.
 
@@ -311,7 +331,7 @@ print(game_server.settings_sets())
 
 ```
 
-### 3.16 Reset Settings
+### 3.17 Reset Settings
 
 Deletes the settings sets to the default.
 
@@ -322,7 +342,7 @@ game_server = GameServer.find_game_server(111111)
 game_server.update_settings()
 ```
 
-### 3.17 Update Settings
+### 3.18 Update Settings
 
 Updates the settings sets.
 
