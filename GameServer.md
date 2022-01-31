@@ -6,7 +6,7 @@ To begin using the GameServer make sure the Client is connected to your Nitrado 
 and before any of the examples below is implemented.
 
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
 ```
 
@@ -51,7 +51,7 @@ query = {'server_name': '[API] API-Testing', 'connect_ip': '111.111.11.111:9996'
 ```
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.status) # => 'active'
 print(game_server.id) # => '10431117'
@@ -62,11 +62,11 @@ print(game_server.id) # => '10431117'
 There are two ways to get all game servers. From the default API which already fetches all or manually.
 
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 all_game_servers = api.game_server # From the default api
 
-from game_server import GameServer
+from nitrado import GameServer
 all_game_servers = GameServer.all() # manually fetching all game servers
 ```
 
@@ -75,7 +75,7 @@ all_game_servers = GameServer.all() # manually fetching all game servers
 You can also fetch a game server by providing the service id.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111) # manually fetching a game server
 ```
 
@@ -84,7 +84,7 @@ game_server = GameServer.find_game_server(111111) # manually fetching a game ser
 Gets the cluster id.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 game_server = game_server.cluster_id()
 ```
@@ -96,7 +96,7 @@ game_server = game_server.cluster_id()
 Downloads the logs into the provided directory path.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 game_server.logs_download('path/to/your/folder')
 ```
@@ -116,7 +116,7 @@ game_server.logs_download('path/to/your/folder')
 Gets the logs of the shooter game. This includes all extra data if gameplay logging is on.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.logs_shooter_game())
 ```
@@ -136,7 +136,7 @@ print(game_server.logs_shooter_game())
 Gets the previously saved logs of the shooter game. This includes all extra data if gameplay logging is on.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.logs_shooter_game_last())
 ```
@@ -156,7 +156,7 @@ print(game_server.logs_shooter_game_last())
 Gets the logs from a restart.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.logs_restart())
 ```
@@ -173,7 +173,7 @@ Wed, 26 Jan 2022 00:49:46 -0500 Server restart requested (WINDOWS)
 Stops the server.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 game_server.stop()
 ```
@@ -183,7 +183,7 @@ game_server.stop()
 Starts the server.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 game_server.start()
 ```
@@ -193,7 +193,7 @@ game_server.start()
 Restarts the server.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 game_server.restart()
 ```
@@ -203,7 +203,7 @@ game_server.restart()
 Gets the settings for donations.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.donation_settings())
 ```
@@ -224,7 +224,7 @@ print(game_server.donation_settings())
 Updates the settings for donations.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 settings = {
     'enable': True,
@@ -250,7 +250,7 @@ game_server.update_donation_settings(**settings)
 Gets a list of all users who have been in the server.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.players())
 ```
@@ -286,7 +286,7 @@ print(game_server.players())
 Gets the game's settings in different sets. The example is a very small snippet.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.settings_sets())
 ```
@@ -336,7 +336,7 @@ print(game_server.settings_sets())
 Deletes the settings sets to the default.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 
 game_server.update_settings()
@@ -347,7 +347,7 @@ game_server.update_settings()
 Updates the settings sets.
 
 ```python
-from game_server import GameServer
+from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 setting = {
     'category': 'gameini', 

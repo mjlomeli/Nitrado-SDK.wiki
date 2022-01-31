@@ -4,7 +4,7 @@ To begin using the Services make sure the Client is connected to your Nitrado ac
 This should be declared once and before any of the examples below is implemented. 
 
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
 ```
 
@@ -35,7 +35,7 @@ suspending_in = 2191250
 deleting_in = 2796050
 ```
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 print(service.status) # => 'active'
 print(service.id) # => '10431117'
@@ -45,25 +45,25 @@ print(service.id) # => '10431117'
 ### 2.3 Getting all Services
 There are two ways to get all services. From the default API which already fetches all or manually.
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 all_services = api.services # From the default api
 
-from services import Services
+from nitrado import Services
 all_services = Services.all() # manually fetching all services
 ```
 
 ### 2.4 Getting service by service id
 You can also fetch a service by providing the service id.
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111) # manually fetching a service
 ```
 
 ### 2.5 Convert service to GameServer
 A service can be converted to a GameServer.
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 game_server = service.game_server()
 ```
@@ -72,7 +72,7 @@ game_server = service.game_server()
 ### 2.6 Logs
 Gets the logs of the service. This includes server changes (e.g. restarts/reboots).
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 print(service.logs())
 ```
@@ -101,7 +101,7 @@ print(service.logs())
 ### 2.7 Notifications
 Gets a list of all the notifications
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 print(service.notifications())
 ```
@@ -109,7 +109,7 @@ print(service.notifications())
 ### 2.8 List Tasks
 Gets a list of all the automated tasks (e.g. daily server restarts).
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 print(service.tasks())
 ```
@@ -139,7 +139,7 @@ available:
  - game_server_start
  - game_server_stop
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 task = {
     'minute': '6',
@@ -160,7 +160,7 @@ available:
 - game_server_start
 - game_server_stop
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 task = {
     'task_id': 123,
@@ -178,7 +178,7 @@ service.update_task(**task) # => True if successful else False
 ### 2.11 Delete Task
 Deletes an automated tasks having the task id.
 ```python
-from services import Services
+from nitrado import Services
 service = Services.find_service(111111)
 service.delete_task(123) # => True if successful else False
 ```

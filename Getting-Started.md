@@ -6,7 +6,7 @@
 To begin using the API the Client must first be connected to your Nitrado account.
 
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 
 NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
 api = NitradoAPI()
@@ -15,7 +15,7 @@ api = NitradoAPI()
 **or**
 
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 
 api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 ```
@@ -26,7 +26,7 @@ These two examples show how to get the service and game server data.
 
 ### 1.2 Services
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 
 api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 
@@ -43,7 +43,7 @@ print(services)
 
 ### 1.3 GameServer
 ```python
-from nitrado_api import NitradoAPI
+from nitrado import NitradoAPI
 
 api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
 
