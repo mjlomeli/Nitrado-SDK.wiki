@@ -8,7 +8,7 @@ To begin using the API the Client must first be connected to your Nitrado accoun
 ```python
 from nitrado import NitradoAPI
 
-NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
+NitradoAPI.initialize_client("your-api-key")
 api = NitradoAPI()
 ```
 
@@ -17,7 +17,7 @@ api = NitradoAPI()
 ```python
 from nitrado import NitradoAPI
 
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 ```
 
 ### Using the API
@@ -28,7 +28,7 @@ These two examples show how to get the service and game server data.
 ```python
 from nitrado import NitradoAPI
 
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 
 services = api.services
 print(services)
@@ -45,7 +45,7 @@ print(services)
 ```python
 from nitrado import NitradoAPI
 
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 
 gameserver = api.game_servers
 print(gameserver)
@@ -154,7 +154,7 @@ print(banned)
 ### 1.7 Health Check
 Checks the health of your connection with the API.
 ```python
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 print(api.health_check())
 ```
 > 'All systems operate as expected.'
@@ -163,7 +163,7 @@ print(api.health_check())
 ### 1.8 Maintenance Status
 Gives you the status of your cloud, dns, domain, and pmacct.
 ```python
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 print(api.maintenance_status())
 ```
 
@@ -185,7 +185,7 @@ print(api.maintenance_status())
 ### 1.9 API Version
 Gets the API Version
 ```python
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 print(api.version())
 ```
 

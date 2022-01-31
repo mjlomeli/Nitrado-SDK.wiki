@@ -7,7 +7,7 @@ and before any of the examples below is implemented.
 
 ```python
 from nitrado import NitradoAPI
-NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
+NitradoAPI.initialize_client("your-api-key")
 ```
 
 ### Using GameServer
@@ -63,7 +63,7 @@ There are two ways to get all game servers. From the default API which already f
 
 ```python
 from nitrado import NitradoAPI
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 all_game_servers = api.game_server # From the default api
 
 from nitrado import GameServer

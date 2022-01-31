@@ -5,7 +5,7 @@ This should be declared once and before any of the examples below is implemented
 
 ```python
 from nitrado import NitradoAPI
-NitradoAPI.initialize_client("https://api.nitrado.net/", "your-api-key")
+NitradoAPI.initialize_client("your-api-key")
 ```
 
 ### Using Services
@@ -46,7 +46,7 @@ print(service.id) # => '10431117'
 There are two ways to get all services. From the default API which already fetches all or manually.
 ```python
 from nitrado import NitradoAPI
-api = NitradoAPI("https://api.nitrado.net/", "your-api-key")
+api = NitradoAPI("your-api-key")
 all_services = api.services # From the default api
 
 from nitrado import Services
