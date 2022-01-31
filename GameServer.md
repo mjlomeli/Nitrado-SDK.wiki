@@ -54,7 +54,7 @@ query = {'server_name': '[API] API-Testing', 'connect_ip': '111.111.11.111:9996'
 from nitrado import GameServer
 game_server = GameServer.find_game_server(111111)
 print(game_server.status) # => 'active'
-print(game_server.id) # => 10431117
+print(game_server.service_id) # => 10431117
 ```
 
 ### 3.3 Getting all GameServers
