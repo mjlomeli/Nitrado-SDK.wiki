@@ -64,7 +64,7 @@ There are two ways to get all game servers. From the default API which already f
 ```python
 from nitrado import NitradoAPI
 api = NitradoAPI("your-api-key")
-all_game_servers = api.game_server # From the default api
+all_game_servers = api.game_servers # From the default api
 
 from nitrado import GameServer
 all_game_servers = GameServer.all() # manually fetching all game servers
