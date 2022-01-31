@@ -52,9 +52,9 @@ query = {'server_name': '[API] API-Testing', 'connect_ip': '111.111.11.111:9996'
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.status) # => 'active'
-print(game_server.id) # => '10431117'
+print(game_server.service_id) # => 10431117
 ```
 
 ### 3.3 Getting all GameServers
@@ -64,10 +64,10 @@ There are two ways to get all game servers. From the default API which already f
 ```python
 from nitrado import NitradoAPI
 api = NitradoAPI("your-api-key")
-all_game_servers = api.game_server # From the default api
+all_game_servers = api.game_servers # From the default api
 
 from nitrado import GameServer
-all_game_servers = GameServer.all() # manually fetching all game servers
+all_game_servers = GameServer.all() # fetches all game servers
 ```
 
 ### 3.4 Getting game server by service id
@@ -76,7 +76,7 @@ You can also fetch a game server by providing the service id.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111) # manually fetching a game server
+game_server = GameServer.find_by_id(111111) # fetches a game server
 ```
 
 ### 3.5 Cluster Id
@@ -85,11 +85,11 @@ Gets the cluster id.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 game_server = game_server.cluster_id()
 ```
 
-> '=fjlsajfdkajsflkjsakljfklasdjlfj12312312313213'
+> '=n12n123j123lj1232312313213'
 
 ### 3.6 Download Logs
 
@@ -97,18 +97,8 @@ Downloads the logs into the provided directory path.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 game_server.logs_download('path/to/your/folder')
-```
-
-```text
-[2022.01.30-15.44.16:154][884]2022.01.30_15.44.16: API joined this ARK!
-[2022.01.30-15.48.00:661][515]2022.01.30_15.48.00: API - Lvl 74 () was killed!
-[2022.01.30-15.48.55:898][127]2022.01.30_15.48.55: API (API): hello
-[2022.01.30-15.48.59:154][225]2022.01.30_15.48.59: API (API): how is everyone
-[2022.01.30-15.49.03:639][360]2022.01.30_15.49.03: API (API): what am i doing here....
-[2022.01.30-15.49.14:631][657]2022.01.30_15.49.14: API (API): i'm all by myself going crazy talking to no one!
-[2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): alright, bye
 ```
 
 ### 3.7 Logs Shooter Game
@@ -117,7 +107,7 @@ Gets the logs of the shooter game. This includes all extra data if gameplay logg
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.logs_shooter_game())
 ```
 
@@ -137,7 +127,7 @@ Gets the previously saved logs of the shooter game. This includes all extra data
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.logs_shooter_game_last())
 ```
 
@@ -145,10 +135,9 @@ print(game_server.logs_shooter_game_last())
 [2022.01.30-15.44.16:154][884]2022.01.30_15.44.16: API joined this ARK!
 [2022.01.30-15.48.00:661][515]2022.01.30_15.48.00: API - Lvl 74 () was killed!
 [2022.01.30-15.48.55:898][127]2022.01.30_15.48.55: API (API): hello
-[2022.01.30-15.48.59:154][225]2022.01.30_15.48.59: API (API): how is everyone
+[2022.01.30-15.48.59:154][225]2022.01.30_15.48.59: API (API): Welcome to skynet!
 [2022.01.30-15.49.03:639][360]2022.01.30_15.49.03: API (API): what am i doing here....
-[2022.01.30-15.49.14:631][657]2022.01.30_15.49.14: API (API): i'm all by myself going crazy talking to no one!
-[2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): alright, bye
+[2022.01.30-15.49.20:997][849]2022.01.30_15.49.20: API (API): asta la vista, bye
 ```
 
 ### 3.9 Logs Restart
@@ -157,7 +146,7 @@ Gets the logs from a restart.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.logs_restart())
 ```
 
@@ -174,7 +163,7 @@ Stops the server.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 game_server.stop()
 ```
 
@@ -184,7 +173,7 @@ Starts the server.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 game_server.start()
 ```
 
@@ -194,7 +183,7 @@ Restarts the server.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 game_server.restart()
 ```
 
@@ -204,7 +193,7 @@ Gets the settings for donations.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.donation_settings())
 ```
 
@@ -225,7 +214,7 @@ Updates the settings for donations.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 settings = {
     'enable': True,
     'welcome_message': "Donating helps me maintain these services for you.",
@@ -251,7 +240,7 @@ Gets a list of all users who have been in the server.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.players())
 ```
 
@@ -287,7 +276,7 @@ Gets the game's settings in different sets. The example is a very small snippet.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 print(game_server.settings_sets())
 ```
 
@@ -337,7 +326,7 @@ Deletes the settings sets to the default.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 
 game_server.update_settings()
 ```
@@ -348,7 +337,7 @@ Updates the settings sets.
 
 ```python
 from nitrado import GameServer
-game_server = GameServer.find_game_server(111111)
+game_server = GameServer.find_by_id(111111)
 setting = {
     'category': 'gameini', 
     'key': 'AutoPvEStartTimeSeconds',

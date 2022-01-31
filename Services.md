@@ -36,9 +36,9 @@ deleting_in = 2796050
 ```
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 print(service.status) # => 'active'
-print(service.id) # => '10431117'
+print(service.id) # => 10431117
 ```
 
 
@@ -50,21 +50,21 @@ api = NitradoAPI("your-api-key")
 all_services = api.services # From the default api
 
 from nitrado import Services
-all_services = Services.all() # manually fetching all services
+all_services = Services.all() # fetches all services
 ```
 
 ### 2.4 Getting service by service id
 You can also fetch a service by providing the service id.
 ```python
 from nitrado import Services
-service = Services.find_service(111111) # manually fetching a service
+service = Services.find_by_id(111111) # manually fetching a service
 ```
 
 ### 2.5 Convert service to GameServer
 A service can be converted to a GameServer.
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 game_server = service.game_server()
 ```
 
@@ -73,7 +73,7 @@ game_server = service.game_server()
 Gets the logs of the service. This includes server changes (e.g. restarts/reboots).
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 print(service.logs())
 ```
 ```json
@@ -102,7 +102,7 @@ print(service.logs())
 Gets a list of all the notifications
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 print(service.notifications())
 ```
 
@@ -110,7 +110,7 @@ print(service.notifications())
 Gets a list of all the automated tasks (e.g. daily server restarts).
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 print(service.tasks())
 ```
 ```json
@@ -140,7 +140,7 @@ available:
  - game_server_stop
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 task = {
     'minute': '6',
     'hour': '5',
@@ -161,7 +161,7 @@ available:
 - game_server_stop
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 task = {
     'task_id': 123,
     'minute': '6',
@@ -179,6 +179,6 @@ service.update_task(**task) # => True if successful else False
 Deletes an automated tasks having the task id.
 ```python
 from nitrado import Services
-service = Services.find_service(111111)
+service = Services.find_by_id(111111)
 service.delete_task(123) # => True if successful else False
 ```
