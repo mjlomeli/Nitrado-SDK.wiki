@@ -1,4 +1,12 @@
 
+## Installing
+In your terminal install the nitrado package with pip.
+
+```shell
+pip install nitrado
+```
+<br />
+
 # Interface
 
 ## 1. NitradoAPI
