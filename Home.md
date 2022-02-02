@@ -1,12 +1,6 @@
 # Technical Overview
 
 
-## Installing
-In your terminal install the nitrado package with pip.
-
-```shell
-pip install nitrado
-```
 
 ## Table of contents
 ### 1. [Create API Key](https://github.com/mjlomeli/NitradoAPI/wiki#creating-an-api-key)
