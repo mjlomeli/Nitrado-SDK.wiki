@@ -1,5 +1,7 @@
 # Technical Overview
 
+#### Latest release
+> <a href="https://github.com/mjlomeli/NitradoAPI/releases/tag/v0.0.5">v0.0.5<a/>
 
 
 ## Table of contents
