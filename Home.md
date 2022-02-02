@@ -1,8 +1,8 @@
-# Technical Overview
-
 #### Latest release
 > <a href="https://github.com/mjlomeli/NitradoAPI/releases/tag/v0.0.5">v0.0.5<a/>
+<br />
 
+# Technical Overview
 
 ## Table of contents
 ### 1. [Create API Key](https://github.com/mjlomeli/NitradoAPI/wiki#creating-an-api-key)
