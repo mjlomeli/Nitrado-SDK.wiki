@@ -28,7 +28,6 @@ These two examples show how to get the service and game server data.
 from nitrado import NitradoAPI
 
 nitrado = NitradoAPI("your-api-key")
-
 nitrado.services()
 ```
 ```python
@@ -43,10 +42,8 @@ nitrado.services()
 ```python
 from nitrado import NitradoAPI
 
-api = NitradoAPI("your-api-key")
-
-gameserver = api.game_servers
-print(gameserver)
+nitrado = NitradoAPI("your-api-key")
+nitrado.game_servers()
 ```
 ```python
 [
