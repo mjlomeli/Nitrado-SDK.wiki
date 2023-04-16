@@ -175,12 +175,10 @@ nitrado.maintenance_status()
 
 ```json
 {
-  "maintenance": {
     "cloud_backend": false,
     "dns_backend": false,
     "domain_backend": false,
     "pmacct_backend": false
-  }
 }
 ```
 
