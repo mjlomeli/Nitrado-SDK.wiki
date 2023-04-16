@@ -5,76 +5,46 @@ This should be declared once and before any of the examples below is implemented
 
 ```python
 from nitrado import NitradoAPI
-NitradoAPI.initialize_client("your-api-key")
+nitrado = NitradoAPI('your-api-key')
 ```
 
-### Using Services
-Once connected to the client, you should have access to any of the API calls in these examples.
-
-### 2.2 Service Attributes
-Each service has the following public attributes with example data.
-```
-id = 10431117
-location_id = 7
-status = 'active'
-status_code = None
-websocket_token = '111111111111111111111111111'
-user_id = 1299121
-username = 'ni111111_1'
-comment = None
-auto_extension = False
-auto_extension_duration = 720
-auto_extension_external = False
-type = 'gameserver'
-type_human = 'Publicserver 70 Slots'
-details = {'address': '111.111.111.111:9996', 'name': '[API] Server-Name', 'game': 'ARK: Survival Evolved (Xbox One)', 'portlist_short': 'arkxb', 'folder_short': 'arkxb', 'slots': 70}
-start_date = '2022-01-26T06:29:19'
-suspend_date = '2022-02-25T06:44:19'
-delete_date = '2022-03-04T06:44:19'
-suspending_in = 2191250
-deleting_in = 2796050
-```
-```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-print(service.status) # => 'active'
-print(service.id) # => 10431117
-```
-
-
-### 2.3 Getting all Services
-There are two ways to get all services. From the default API which already fetches all or manually.
+### 2.1 Getting all Services
+Gets a list of all your Nitrado services.
 ```python
 from nitrado import NitradoAPI
-api = NitradoAPI("your-api-key")
-all_services = api.services # From the default api
 
-from nitrado import Services
-all_services = Services.all() # fetches all services
+nitrado = NitradoAPI("your-api-key")
+nitrado.services()
 ```
 
 ### 2.4 Getting service by service id
 You can also fetch a service by providing the service id.
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111) # manually fetching a service
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.find_service_by_id(123456)
 ```
 
 ### 2.5 Convert service to GameServer
 A service can be converted to a GameServer.
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-game_server = service.game_server()
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service = nitrado.find_service_by_id(123456)
+game_server = nitrado.find_game_by_service_id(service_id)
 ```
 
 
 ### 2.6 Logs
 Gets the logs of the service. This includes server changes (e.g. restarts/reboots).
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-print(service.logs())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service = nitrado.find_service_by_id(123456)
+service.logs()
 ```
 ```json
 [
@@ -101,17 +71,21 @@ print(service.logs())
 ### 2.7 Notifications
 Gets a list of all the notifications
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-print(service.notifications())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service = nitrado.find_service_by_id(123456)
+service.notifications()
 ```
 
 ### 2.8 List Tasks
 Gets a list of all the automated tasks (e.g. daily server restarts).
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-print(service.tasks())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service =nitrado.find_service_by_id(123456)
+service.tasks()
 ```
 ```json
 [
@@ -139,8 +113,10 @@ available:
  - game_server_start
  - game_server_stop
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service = nitrado.find_service_by_id(123456)
 task = {
     'minute': '6',
     'hour': '5',
@@ -176,9 +152,11 @@ service.update_task(**task) # => True if successful else False
 ```
 
 ### 2.11 Delete Task
-Deletes an automated tasks having the task id.
+Deletes an automated task having the task id.
 ```python
-from nitrado import Services
-service = Services.find_by_id(111111)
-service.delete_task(123) # => True if successful else False
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+service = nitrado.find_service_by_id(123456)
+service.delete_task(21455) # => True if successful else False
 ```
