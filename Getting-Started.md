@@ -11,21 +11,12 @@ pip install nitrado
 
 ## 1. NitradoAPI
 ### 1.1 Connect To Client
-To begin using the API the Client must first be connected to your Nitrado account.
+To begin using the API you must first be connected to your Nitrado account.
 
 ```python
 from nitrado import NitradoAPI
 
-NitradoAPI.initialize_client("your-api-key")
-api = NitradoAPI()
-```
-
-**or**
-
-```python
-from nitrado import NitradoAPI
-
-api = NitradoAPI("your-api-key")
+nitrado = NitradoAPI('your-api-key')
 ```
 
 ### Using the API
@@ -36,10 +27,9 @@ These two examples show how to get the service and game server data.
 ```python
 from nitrado import NitradoAPI
 
-api = NitradoAPI("your-api-key")
+nitrado = NitradoAPI("your-api-key")
 
-services = api.services
-print(services)
+nitrado.services()
 ```
 ```python
 [
@@ -72,8 +62,10 @@ print(gameserver)
 ### 1.4 Unofficial Server List
 Gets a list of all the servers currently online on unofficial.
 ```python
-unofficial = NitradoAPI.unofficial_server_list()
-print(unofficial)
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.unofficial_server_list()
 ```
 ```json
 [
@@ -109,8 +101,10 @@ print(unofficial)
 ### 1.5 Official Server List
 Gets a list of all the servers currently online on official.
 ```python
-official = NitradoAPI.official_server_list()
-print(official)
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.official_server_list()
 ```
 ```json
 [
@@ -145,8 +139,10 @@ print(official)
 ### 1.6 Ark Banned List
 Gets a list of all the Xbox Player id's banned from Ark.
 ```python
-banned = NitradoAPI.banned_list()
-print(banned)
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.banned_list()
 ```
 
 ```json
@@ -162,8 +158,10 @@ print(banned)
 ### 1.7 Health Check
 Checks the health of your connection with the API.
 ```python
-api = NitradoAPI("your-api-key")
-print(api.health_check())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.health_check()
 ```
 > 'All systems operate as expected.'
 
@@ -171,8 +169,10 @@ print(api.health_check())
 ### 1.8 Maintenance Status
 Gives you the status of your cloud, dns, domain, and pmacct.
 ```python
-api = NitradoAPI("your-api-key")
-print(api.maintenance_status())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.maintenance_status()
 ```
 
 
@@ -193,8 +193,10 @@ print(api.maintenance_status())
 ### 1.9 API Version
 Gets the API Version
 ```python
-api = NitradoAPI("your-api-key")
-print(api.version())
+from nitrado import NitradoAPI
+
+nitrado = NitradoAPI('your-api-key')
+nitrado.version()
 ```
 
 > 'nitrapi-794'
