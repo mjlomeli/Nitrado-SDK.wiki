@@ -13,22 +13,27 @@ From your account, head over to the options. Click on the
 **Developer Portal**.
 
 <img src="./images/account.png" alt="account" /><br />
-
+<br />
+<br />
 ## Developer Portal
 In the **Developer Portal** you'll want to create a long-life token.
 
 <img src="./images/developer.png" alt="developer"/><br />
-
+<br />
+<br />
 
 ## Long Life Token
 Add a description for your token and check the areas of access you'd
 want your token to be granted.
 
 <img src="./images/token.png" alt="token" /><br />
-
+<br />
+<br />
 
 ## API Key
 This is your API Key. Don't share it with anyone. They key can potentially be used to
 change your account password or stop your server, depending on the access you chose to grant.
 
 <img src="./images/key.png" alt="key" /><br />
+<br />
+<br />
