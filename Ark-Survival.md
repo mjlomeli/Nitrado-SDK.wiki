@@ -65,7 +65,7 @@ ark.cluster_id()
 
 
 ### Logs
-```
+```python
 from nitrado.games import ArkSurvival
 
 ark = ArkSurvival.find_by_id(123456)
