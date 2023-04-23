@@ -75,3 +75,44 @@ last_logs = ark.log_shooter_game_last()   # string of the previous logs
 system_logs = ark.log_restart()           # string of the system logs
 ```
 
+### Unofficial Server List
+```python
+from nitrado.games import ArkSurvival
+
+unofficial = ArkSurvival.unofficial_server_list()
+print(unofficial)
+
+[
+   {'IP': '1.212.134.8', 'MaxPlayers': 70, 'MapName': 'LostIsland', 'NumPlayers': 1, 'Name': '[US] Server_1', ...}, 
+   {'IP': '2.214.205.45', 'MaxPlayers': 70, 'MapName': 'Fjordur', 'NumPlayers': 3, 'Name': '[Uk] Server 2', ...}, 
+]
+```
+
+### Official Server List
+```python
+from nitrado.games import ArkSurvival
+
+official = ArkSurvival.official_server_list()
+print(official)
+
+[
+   {'IP': '1.214.134.8', 'MaxPlayers': 70, 'MapName': 'LostIsland', 'NumPlayers': 1, 'Name': '[US] Server 1', ...}, 
+   {'IP': '2.214.205.45', 'MaxPlayers': 70, 'MapName': 'Fjordur', 'NumPlayers': 3, 'Name': '[UK] Server 2', ...}, 
+   {'IP': '3.251.238.210', 'MaxPlayers': 70, 'MapName': 'Gen2', 'NumPlayers': 4, 'Name': '[EU] Server 3', ...}
+]
+
+```
+
+#### Banned List
+```python
+from nitrado.games import ArkSurvival
+
+banned = ArkSurvival.banned_list()   # list of banned players by xuid 
+print(banned)
+
+[
+   '2535459557465893', 
+   '2535433809320924', 
+   '2535440029615974'
+]
+```
