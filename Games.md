@@ -40,7 +40,7 @@ ark.restart()  # restarts the server
 ark.stop()     # stops the server
 ```
 
-### Ark Server Players
+### Ark Players
 ```python
 from nitrado.games import ArkSurvival
 
