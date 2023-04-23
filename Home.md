@@ -1,5 +1,5 @@
 #### Latest release
-> <a href="https://github.com/mjlomeli/NitradoAPI/releases/tag/v1.0.7">v1.0.7<a/>
+> <a href="https://github.com/mjlomeli/NitradoAPI/releases/tag/v1.0.12">v1.0.12<a/>
 <br />
 
 # Technical Overview
