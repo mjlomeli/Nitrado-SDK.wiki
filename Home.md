@@ -9,10 +9,12 @@
    > Guide on how to get access to your API key.
 ### 2. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
    > Shows how to link your key with the program
-### 3. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
+### 3. [Globals](https://github.com/mjlomeli/NitradoAPI/wiki/Globals)
+   > Basic requests from Nitrado for health and maintenance checks.
+### 4. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
    > Data provided outside of the game server. Like server status, user id, and auto extension plan.
-### 4. [GameServer](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
+### 5. [GameServer](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
    > Data directly related to the game server. This includes the player list, game settings, etc.
-### 5. [Games](https://github.com/mjlomeli/NitradoAPI/wiki/Games)
+### 6. [Games](https://github.com/mjlomeli/NitradoAPI/wiki/Games)
    > Useful libraries to help with specific games.
 
