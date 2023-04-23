@@ -1,0 +1,34 @@
+
+# Creating an API Key
+To have access to the Nitrado you must have an account created at [Nitrado](https://server.nitrado.net/)
+and create an API key.
+
+## Login
+Login and go into your account.
+
+<img src="./images/dropdown.png" alt="login" width="150px"/><br />
+
+## Account
+From your account, head over to the options. Click on the
+**Developer Portal**.
+
+<img src="./images/account.png" alt="account" /><br />
+
+## Developer Portal
+In the **Developer Portal** you'll want to create a long-life token.
+
+<img src="./images/developer.png" alt="developer"/><br />
+
+
+## Long Life Token
+Add a description for your token and check the areas of access you'd
+want your token to be granted.
+
+<img src="./images/token.png" alt="token" /><br />
+
+
+## API Key
+This is your API Key. Don't share it with anyone. They key can potentially be used to
+change your account password or stop your server, depending on the access you chose to grant.
+
+<img src="./images/key.png" alt="key" /><br />
