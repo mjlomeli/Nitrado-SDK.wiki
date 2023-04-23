@@ -1,5 +1,5 @@
 
-## Ark Survival
+# Xbox Only
 
 ### Get Servers
 ```python
