@@ -3,34 +3,34 @@
 
 ### Get Servers
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-arks = ArkSurvival.all()
+arks = ArkServer.all()
 print(arks)
 
 [
-   <ArkSurvival(service_id=11111111, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
-   <ArkSurvival(service_id=22222222, server_name='[UK] SERVER 2', player_current=0, status='started', ...)>, 
+   <ArkServer(service_id=11111111, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
+   <ArkServer(service_id=22222222, server_name='[UK] SERVER 2', player_current=0, status='started', ...)>, 
 ]
 ```
 
 ### Find Server By ID
 
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-ark = ArkSurvival.find_by_id(123456)  # the id is formally called a service id
+ark = ArkServer.find_by_id(123456)  # the id is formally called a service id
 print(ark)
 
-<ArkSurvival(service_id=123456, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
+<ArkServer(service_id=123456, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
 ```
 
 ### Start, Restart, Stop A Server
 
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-ark = ArkSurvival.find_by_id(123456)
+ark = ArkServer.find_by_id(123456)
 
 ark.start()    # starts the server
 ark.restart()  # restarts the server
@@ -39,9 +39,9 @@ ark.stop()     # stops the server
 
 ### Server Players
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-ark = ArkSurvival.find_by_id(123456)
+ark = ArkServer.find_by_id(123456)
 print(ark.players())   # Lists all player information
 
 [
@@ -55,9 +55,9 @@ print(ark.players())   # Lists all player information
 
 ### Cluster ID
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-ark = ArkSurvival.find_by_id(123456)
+ark = ArkServer.find_by_id(123456)
 ark.cluster_id()
 
 "abcdefghijklmnop123456789"
@@ -66,9 +66,9 @@ ark.cluster_id()
 
 ### Logs
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-ark = ArkSurvival.find_by_id(123456)
+ark = ArkServer.find_by_id(123456)
 
 logs = ark.log_shooter_game()             # string of the logs
 last_logs = ark.log_shooter_game_last()   # string of the previous logs
@@ -77,9 +77,9 @@ system_logs = ark.log_restart()           # string of the system logs
 
 ### Unofficial Server List
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-unofficial = ArkSurvival.unofficial_server_list()
+unofficial = ArkServer.unofficial_server_list()
 print(unofficial)
 
 [
@@ -90,9 +90,9 @@ print(unofficial)
 
 ### Official Server List
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-official = ArkSurvival.official_server_list()
+official = ArkServer.official_server_list()
 print(official)
 
 [
@@ -105,9 +105,9 @@ print(official)
 
 #### Banned List
 ```python
-from nitrado.games import ArkSurvival
+from nitrado.games import ArkServer
 
-banned = ArkSurvival.banned_list()   # list of banned players by xuid 
+banned = ArkServer.banned_list()   # list of banned players by xuid 
 print(banned)
 
 [
