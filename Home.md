@@ -7,7 +7,7 @@
 ## Table of contents
 ### 1. [Generate an API Key](https://github.com/mjlomeli/NitradoAPI/wiki/Generate-API-Key)
    > Guide on how to get access to your API key.
-### 2. [Connecting to Nitrado](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
+### 2. [Getting Started](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
    > Shows how to link your key with the program
 ### 3. [Services](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
    > Data provided outside of the game server. Like server status, user id, and auto extension plan.
