@@ -32,7 +32,7 @@ from nitrado import Global
 version = Global.version()
 print(version)
 
-<Global(success=True, data=None, message='nitrapi-1201-nndkm', status='success')>
+'nitrapi-1201-nndkm'
 ```
 
 
