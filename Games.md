@@ -12,9 +12,8 @@ arks = ArkSurvival.all()
 print(arks)
 
 [
-    <GameServer(service_id=11111111, status='started', query={'server_name': '[API] My-Server-1', 'connect_ip': '111.111.111.111:9996', 'map': 'LostIsland', 'version': '943.10', 'player_current': 0, 'player_max': 70, 'players': []})>,
-    <GameServer(service_id=11111112, status='started', query={'server_name': '[API] My-Server-2', 'connect_ip': '111.111.111.112:9996', 'map': 'Ragnarok', 'version': '943.10', 'player_current': 0, 'player_max': 70, 'players': []})>,
-    <GameServer(service_id=11111113, status='started', query={'server_name': '[API] My-Server-3', 'connect_ip': '111.111.111.113:9996', 'map': 'TheIsland', 'version': '943.10', 'player_current': 0, 'player_max': 70, 'players': []})>
+   <ArkSurvival(service_id=11111111, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
+   <ArkSurvival(service_id=22222222, server_name='[UK] SERVER 2', player_current=0, status='started', ...)>, 
 ]
 ```
 
@@ -26,7 +25,7 @@ from nitrado.games import ArkSurvival
 ark = ArkSurvival.find_by_id(123456)
 print(ark)
 
-<GameServer(service_id=11111111, status='started', query={'server_name': '[API] My-Server-1', 'connect_ip': '111.111.111.111:9996', 'map': 'LostIsland', 'version': '943.10', 'player_current': 0, 'player_max': 70, 'players': []})>
+<ArkSurvival(service_id=11111111, server_name='[US] SERVER 1', player_current=0, status='started', ...)>,
 ```
 
 ### Ark Server (start, restart, stop)
@@ -46,6 +45,23 @@ ark.stop()     # stops the server
 from nitrado.games import ArkSurvival
 
 ark = ArkSurvival.find_by_id(123456)
-
 print(ark.players())   # Lists all player information
+
+[
+   <Players(name='PlayerGamerTag_1', online=True)>, 
+   <Players(name='PlayerGamerTag_2', online=True)>, 
+   <Players(name='PlayerGamerTag_3', online=False)>
+]
+
+```
+
+
+### Ark Cluster ID
+```python
+from nitrado.games import ArkSurvival
+
+ark = ArkSurvival.find_by_id(123456)
+ark.cluster_id()
+
+"abcdefghijklmnop123456789"
 ```
