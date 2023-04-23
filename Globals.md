@@ -36,3 +36,19 @@ print(version)
 ```
 
 
+## Full Game List
+```python
+from nitrado import Global
+
+games = Global.full_game_list()
+print(games)
+
+[
+   <Game(name='ARK: Survival Evolved (Xbox One)', locations=[DE,US,GB,...])>,
+   <Game(name='Arma 2: Operation Arrowhead', locations=[DE,US,GB,...])>,
+   <Game(name='Jedi Knight: Jedi Academy', locations=[DE,US,GB,...])>,
+   <Game(name='Last Oasis', locations=[DE,US,GB,...])>,
+   ...
+]
+
+```
