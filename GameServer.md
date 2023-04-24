@@ -14,7 +14,7 @@ print(gameserver)
 <br />
 
 ### All GameServers
-Gets all gameservers in your account.
+Gets all gameservers on your account.
 
 ```python
 from nitrado import GameServer
