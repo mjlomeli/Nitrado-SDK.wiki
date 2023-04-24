@@ -4,7 +4,7 @@ Every server is identified by a service id. Use this number to find it.
 ```python
 from nitrado import Service
 
-service = Service.find_by_id(123456)
+service = Service.find_by_id(123456)  # 123456 is the service id
 print(service)
 
 <Service(id=1011112, username='ni11111_1', details={'address': '111.111.111.112:9996', 'name': '[API] My-Server-2', 'game': 'ARK: Survival Evolved > (Xbox One)', 'portlist_short': 'arkxb', 'folder_short': 'arkxb', 'slots': 70})>
