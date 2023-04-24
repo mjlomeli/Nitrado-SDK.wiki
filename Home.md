@@ -1,5 +1,8 @@
 # Technical Overview
 
+<br />
+<br />
+
 ## Table of contents
 ### 1. [Generate an API Key](https://github.com/mjlomeli/NitradoAPI/wiki/Generate-API-Key)
    > Guide on how to get access to your API key.
