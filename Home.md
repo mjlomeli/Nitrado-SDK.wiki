@@ -1,5 +1,3 @@
-# Technical Overview
-
 <br />
 <br />
 
