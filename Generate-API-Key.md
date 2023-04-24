@@ -3,10 +3,14 @@
 To have access to the Nitrado you must have an account created at [Nitrado](https://server.nitrado.net/)
 and create an API key.
 
+<br />
+
 ## Login
 Login and go into your account.
 
 <img src="./images/dropdown.png" alt="login" width="150px"/><br />
+
+<br />
 
 ## Account
 From your account, head over to the options. Click on the
@@ -15,6 +19,7 @@ From your account, head over to the options. Click on the
 <img src="./images/account.png" alt="account" /><br />
 <br />
 <br />
+
 ## Developer Portal
 In the **Developer Portal** you'll want to create a long-life token.
 
