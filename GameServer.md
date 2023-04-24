@@ -15,8 +15,6 @@ print(gameserver)
 
 ### All GameServers
 
-There are two ways to get all game servers. From the default API which already fetches all or manually.
-
 ```python
 from nitrado import GameServer
 
