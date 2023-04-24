@@ -11,6 +11,8 @@ print(gameserver)
 <GameServer(service_id=11111111, status='started', query={'server_name': '[API] My-Server-1', 'connect_ip': '111.111.111.111:9996', 'map': 'LostIsland', 'version': '943.10', 'player_current': 0, 'player_max': 70, 'players': []})>
 ```
 
+<br />
+
 ### All GameServers
 
 There are two ways to get all game servers. From the default API which already fetches all or manually.
