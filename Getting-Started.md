@@ -16,6 +16,7 @@ Save your API key as an environment variable labeled as `NITRADO_API_KEY`.
 NITRADO_API_KEY=123456789abcdefghijklmnop
 ```
 
+<br />
 
 ## An alternative way to save the API key
 
