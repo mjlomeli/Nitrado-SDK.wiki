@@ -1,6 +1,5 @@
 ## Find a Service by id
-Each server is identified by a service id. The function `find_by_id` will
-parse the API output.
+Every server is identified by a service id. Use this number to find it.
 
 ```python
 from nitrado import Service
@@ -14,7 +13,7 @@ print(service)
 
 ## All Services
 
-Gives you a list of all Services
+Gives you a list of all Services on your account.
 
 ```python
 from nitrado import Service
