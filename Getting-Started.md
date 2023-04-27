@@ -21,7 +21,7 @@ initialize('nitrado-api-key')
 
 
 ### Multi Uses
-To run save the API key as a project dependency, save your API key as an environment variable labeled as `NITRADO_API_KEY`.
+To run the package multiple times without initializing it, save the API key as an environment variable labeled as `NITRADO_API_KEY`.
 
 ```shell
 NITRADO_API_KEY=123456789abcdefghijklmnop
