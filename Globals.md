@@ -52,3 +52,17 @@ print(games)
 ]
 
 ```
+
+
+
+## Token Info
+```python
+from nitrado import Global, initialize
+
+initialize('your-api-key')
+
+info = Global.token_info()
+print(info)
+
+<Token(username='API_USERNAME', valid=True, expires_at=2147483646)>
+```
