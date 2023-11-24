@@ -11,7 +11,7 @@ pip install nitrado
 ## Registering your API Key
 
 ### Single use
-Running this method will allow you to use the package until the program quits. After which the API key is then discarded.
+Running this method will allow you to use the package until the program quits. When your program terminates, the API key is then discarded.
 
 ```python
 from nitrado import initialize
